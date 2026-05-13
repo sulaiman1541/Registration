@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPortal | Smart Student Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>EduPortal</span>
+            </div>
+            
+            <div class="nav-user" id="navUserInfo">
+                <i class="fas fa-user-circle"></i>
+                <span id="userStatusText">Guest</span>
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="portal-header">
+            <div class="welcome-badge">
+                <i class="fas fa-smile-wink"></i> Hey there! Welcome to EduPortal
+            </div>
+            <h1>Smart Student <span class="highlight">Management</span></h1>
+            <div class="tagline">
+                A complete portal for students to register and track their progress,<br>
+                and teachers to manage the entire class like a boss!
+            </div>
+        </div>
+
+        <!-- Role Cards -->
+        <div id="roleSelectionArea">
+            <div class="cards-wrapper">
+                <!-- Student Card -->
+                <div class="card student-card">
+                    <div class="card-icon"><i class="fas fa-user-graduate"></i></div>
+                    <h2>🙋‍♂️ I'm a Student</h2>
+                    <div class="card-desc">Register for your account and access your profile anytime, anywhere!</div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> 📝 Create Account</li>
+                        <li><i class="fas fa-key"></i> 🔐 Already have account</li>
+                    </ul>
+                    <div class="btn-group">
+                        <button class="btn btn-primary" id="studentSignupAction"><i class="fas fa-user-plus"></i> Create Account</button>
+                        <button class="btn btn-outline" id="studentLoginAction"><i class="fas fa-sign-in-alt"></i> Login</button>
+                    </div>
+                </div>
+                <!-- Teacher Card -->
+                <div class="card teacher-card">
+                    <div class="card-icon"><i class="fas fa-chalkboard-user"></i></div>
+                    <h2>👩‍🏫 I'm a Teacher</h2>
+                    <div class="card-desc">Manage students, view records, and keep everything super organized!</div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-user-plus"></i> 📋 Register as Teacher</li>
+                        <li><i class="fas fa-key"></i> 🔐 Already have account</li>
+                    </ul>
+                    <div class="btn-group">
+                        <button class="btn btn-primary" id="teacherRegisterAction"><i class="fas fa-user-plus"></i> Register</button>
+                        <button class="btn btn-outline" id="teacherLoginAction"><i class="fas fa-sign-in-alt"></i> Login</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features row -->
+        <div class="features-row">
+            <div class="feature-badge">
+                <i class="fas fa-lock"></i>
+                <span>🔒 Secure Login<br>bcrypt hashing</span>
+            </div>
+            <div class="feature-badge">
+                <i class="fas fa-database"></i>
+                <span>📦 Full CRUD<br>Add, Edit, Delete, View</span>
+            </div>
+            <div class="feature-badge">
+                <i class="fas fa-mobile-alt"></i>
+                <span>📱 Responsive Design<br>Works on all devices</span>
+            </div>
+            <div class="feature-badge">
+                <i class="fas fa-cloud-sun"></i>
+                <span>⚡ Real-time Sync<br>Auto-save to cloud</span>
+            </div>
+        </div>
+
+        <!-- Dynamic Panel -->
+        <div id="dynamicContent" class="dashboard-panel" style="display: none;"></div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p><i class="fas fa-shield-alt"></i> EduPortal — Passwords encrypted with bcrypt simulation</p>
+            <p class="footer-love">Made with <i class="fas fa-heart" style="color:#ff6b6b;"></i> for students & teachers</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
